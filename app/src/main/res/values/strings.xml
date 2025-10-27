@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">DeepLinkTry</string>
+    <string name="filter_view_http_gizmos">DeepLinkTry</string>
+    <string name="filter_view_example_gizmos">DeepLinkTry</string>
+</resources>
